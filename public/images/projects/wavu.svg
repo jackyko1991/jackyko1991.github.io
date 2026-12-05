@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" role="img" font-family="Noto Sans, Noto Sans JP, Noto Sans KR, Noto Sans TC, Noto Sans SC, sans-serif">
+<title>The waiters (frontends), the kitchen (backend)</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#37474f"/></marker></defs>
+<rect x="16" y="36" width="250" height="330" rx="10" fill="#f5f9ff" stroke="#90caf9" stroke-width="1.5"/>
+<text text-anchor="middle" dominant-baseline="middle" font-size="15.0" font-weight="normal" fill="#263238"><tspan x="141.0" y="60.0">The waiters (frontends)</tspan></text>
+<rect x="36" y="95" width="210" height="70" rx="6" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5"/>
+<text text-anchor="middle" dominant-baseline="middle" font-size="14.0" font-weight="normal" fill="#0d47a1"><tspan x="141.0" y="120.9">wavu-fiji</tspan><tspan x="141.0" y="139.1">Plugins › Wavu</tspan></text>
+<rect x="36" y="245" width="210" height="70" rx="6" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5"/>
+<text text-anchor="middle" dominant-baseline="middle" font-size="14.0" font-weight="normal" fill="#0d47a1"><tspan x="141.0" y="270.9">wavu-napari</tspan><tspan x="141.0" y="289.1">Run Python Script (Wavu)</tspan></text>
+<rect x="430" y="16" width="554" height="398" rx="12" fill="#ffffff" stroke="#78909c" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text text-anchor="middle" dominant-baseline="middle" font-size="13.5" font-weight="normal" fill="#455a64"><tspan x="707.0" y="392.0">optional: the whole kitchen in a container (Docker / Apptainer)</tspan></text>
+<rect x="450" y="36" width="514" height="330" rx="10" fill="#f6fbf6" stroke="#a5d6a7" stroke-width="1.5"/>
+<text text-anchor="middle" dominant-baseline="middle" font-size="15.0" font-weight="normal" fill="#263238"><tspan x="707.0" y="60.0">The kitchen (backend)</tspan></text>
+<rect x="468" y="172" width="136" height="58" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5"/>
+<text text-anchor="middle" dominant-baseline="middle" font-size="14.0" font-weight="normal" fill="#1b5e20"><tspan x="536.0" y="201.0">wavu worker</tspan></text>
+<rect x="634" y="160" width="156" height="82" rx="6" fill="#fff3e0" stroke="#ef6c00" stroke-width="1.5"/>
+<text text-anchor="middle" dominant-baseline="middle" font-size="14.0" font-weight="normal" fill="#e65100"><tspan x="712.0" y="191.9">your script.py</tspan><tspan x="712.0" y="210.1">PARAMS + run()</tspan></text>
+<path d="M812,166 v70 a66,12 0 0 0 132,0 v-70" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="1.5"/>
+<ellipse cx="878" cy="166" rx="66" ry="12" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="1.5"/>
+<text text-anchor="middle" dominant-baseline="middle" font-size="12.2" font-weight="normal" fill="#4a148c"><tspan x="878.0" y="200.1">its own pixi env</tspan><tspan x="878.0" y="215.9">(the kitchenware)</tspan></text>
+<path d="M246,130 C350,130 380,188 466,192" fill="none" stroke="#37474f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M246,280 C350,280 380,214 466,210" fill="none" stroke="#37474f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M466,201 L268,201" fill="none" stroke="#37474f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M604,201 L632,201" fill="none" stroke="#37474f" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M790,201 L812,201" fill="none" stroke="#6a1b9a" stroke-width="1.6" stroke-dasharray="3 3"/>
+<rect x="297.0" y="108.0" width="82.0" height="20" rx="4" fill="#ffffff"/><text text-anchor="middle" dominant-baseline="middle" font-size="12.5" font-weight="normal" fill="#263238"><tspan x="338.0" y="118.0">your order</tspan></text>
+<rect x="297.0" y="282.0" width="82.0" height="20" rx="4" fill="#ffffff"/><text text-anchor="middle" dominant-baseline="middle" font-size="12.5" font-weight="normal" fill="#263238"><tspan x="338.0" y="292.0">your order</tspan></text>
+<rect x="281.0" y="191.0" width="152.0" height="20" rx="4" fill="#ffffff"/><text text-anchor="middle" dominant-baseline="middle" font-size="12.5" font-weight="normal" fill="#263238"><tspan x="357.0" y="201.0">the plate + live Log</tspan></text>
+</svg>

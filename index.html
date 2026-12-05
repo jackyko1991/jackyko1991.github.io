@@ -1,4 +1,162 @@
----
-layout: home
-title: Home
----
+<!doctype html>
+<html lang="en">
+  <head>
+<!--#include partials/head.html -->
+    <title>Jacky Ko | Computational Imaging Scientist</title>
+    <meta name="description" content="Jacky Ka Long Ko is a computational scientist at the Oxford-ZEISS Centre of Excellence, University of Oxford, working on vascular CFD, bioimage analysis at scale, and Venova, a vascular analysis and CFD platform." />
+    <meta property="og:title" content="Jacky Ka Long Ko, Computational Scientist (Multimodal Imaging)" />
+    <meta property="og:description" content="Jacky Ka Long Ko is a computational scientist at the Oxford-ZEISS Centre of Excellence, University of Oxford, working on vascular CFD, bioimage analysis at scale, and Venova, a vascular analysis and CFD platform." />
+    <meta property="og:url" content="https://jackyko1991.github.io/" />
+    <link rel="canonical" href="https://jackyko1991.github.io/" />
+  </head>
+  <body>
+<!--#include partials/header.html -->
+
+    <div class="page" id="main">
+<!--#include partials/sidebar.html -->
+      <main class="content">
+        <!-- README -->
+        <section class="box readme" id="overview" aria-labelledby="readme-h">
+          <div class="box__title" id="readme-h">README<span>.md</span></div>
+          <div class="box__body markdown">
+            <h2>Hi this is Jacky 👋</h2>
+            <p>
+              I turn raw images into quantitative knowledge, ranging from physical modeling in medical scans to the
+              dynamics of millions of interacting cells. My work spans the full chain in between: image processing,
+              deep learning, simulation, robotic control, and the infrastructure that scales a single pipeline from a
+              laptop to a supercomputer.
+            </p>
+            <ul class="readme__list">
+              <li>🫀 Building <a href="#venova">Venova</a>: angiogram based vascular morphology and haemodynamics simulation platform</li>
+              <li>🌱 <a href="/projects/#learnkit">LearnKit Series</a>: interactive ebooks and codelab spaces</li>
+              <li>📝 Research interests:
+                <ul>
+                  <li>🦠 Smart microscopy</li>
+                  <li>⚕️ Biomedical image processing</li>
+                  <li>💦 Vascular fluid simulations</li>
+                  <li>💔 Vascular diseases analysis</li>
+                  <li>📷 Computer vision (classification, segmentation, registration, tracking)</li>
+                  <li>🥽 Unsupervised learning</li>
+                  <li>🖥️ Distributed GPU computing</li>
+                  <li>🧭 Image based surgical navigation system</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Highlights -->
+        <section id="interests" aria-labelledby="interests-h">
+          <h2 class="section-h" id="interests-h">✨ Highlights</h2>
+          <ul class="cards">
+            <li class="card">
+              <div class="card__head"><h3>See beyond diffraction limits</h3><span class="label">Bioimage Analysis</span></div>
+              <a class="card__img" href="https://pysrx.pages.dev/" target="_blank" rel="noopener"><img src="/images/work/pysrx.jpg" alt="Super-resolution fluorescence image of a cell edge with filaments and puncta" loading="lazy" /></a>
+              <p class="card__text">pySRX reconstructs microscopy data with world models: the microscope is written once as a physical forward model, then light field and lattice SIM data are recovered by deconvolution or a fitted neural field, all scored with the same metrics 🔬</p>
+              <p class="card__link"><a href="https://pysrx.pages.dev/" target="_blank" rel="noopener">Docs</a></p>
+            </li>
+            <li class="card" id="venova">
+              <div class="card__head"><h3>Vascular analysis and CFD</h3><span class="label">Medical AI</span></div>
+              <a class="card__img" href="/projects/#p-venova"><picture><source srcset="/images/work/venova-cad.webp" type="image/webp" media="(prefers-reduced-motion: no-preference)" /><img src="/images/work/venova-cad.jpg" alt="Automated blood-flow simulation in coronary arteries from CT angiography, rendered in Venova" title="Data: public coronary CTA dataset" loading="lazy" /></picture></a>
+              <p class="card__text">Venova turns a CT or MR angiogram into vessel segmentation, centerlines, morphology and blood-flow simulation, building on a decade of my vascular tools 🫀</p>
+              <p class="card__link"><a href="/projects/#p-venova">Project</a></p>
+            </li>
+            <li class="card">
+              <div class="card__head"><h3>From a laptop to a cluster</h3><span class="label">HPC</span></div>
+              <a class="card__img" href="https://cytotactix.pages.dev/" target="_blank" rel="noopener"><picture><source srcset="/images/work/cytotactix-tribolium.webp" type="image/webp" media="(prefers-reduced-motion: no-preference)" /><img src="/images/work/cytotactix-tribolium.jpg" alt="A whole Tribolium embryo with every nucleus segmented and tracked, the view slowly orbiting" loading="lazy" /></picture></a>
+              <p class="card__text">CytoTactix compiles a YAML workflow into a Snakemake DAG that runs the same on a workstation or as hundreds of tile jobs on a Slurm cluster, for T cell killing assays on light-sheet time-lapses ⚡</p>
+              <p class="card__link"><a href="https://cytotactix.pages.dev/" target="_blank" rel="noopener">Docs</a></p>
+            </li>
+            <li class="card">
+              <div class="card__head"><h3>Microscope control</h3><span class="label">Robotics</span></div>
+              <a class="card__img" href="https://oxford-zeiss-centre-of-excellence.github.io/software/in-development/" target="_blank" rel="noopener"><img src="/images/work/tirf-sim.jpg" alt="Laser lines and optics on the TIRF-SIM microscope table" loading="lazy" /></a>
+              <p class="card__text">TIRF-SIM control: rebuilding the control software for our TIRF-SIM super-resolution microscope (V-SIM design, HHMI Janelia) as VSIM 2.0, with FPGA timing, GPU SIM reconstruction and Python control 🤖</p>
+              <p class="card__link"><a href="https://oxford-zeiss-centre-of-excellence.github.io/software/in-development/" target="_blank" rel="noopener">In development</a></p>
+            </li>
+            <li class="card">
+              <div class="card__head"><h3>Physics Tensor Computing Agent</h3><span class="label">LearnKit</span></div>
+              <a class="card__img" href="https://jackyko1991.github.io/tensorizer/" target="_blank" rel="noopener"><img src="/images/work/learnkit-tensorizer.jpg" alt="Tensorizer workspace: a pendulum problem with equations, PyTorch code and results" loading="lazy" /></a>
+              <p class="card__text">Tensorizer: physics equations from vector form to index notation, PyTorch einsum code and an animated solution. Bring your own AI agent through its skills and MCP connector to study and run every problem 📚</p>
+              <p class="card__link"><a href="https://jackyko1991.github.io/tensorizer/" target="_blank" rel="noopener">Site</a> / <a href="https://github.com/jackyko1991/tensorizer" target="_blank" rel="noopener"><svg class="gh-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>Code</a></p>
+            </li>
+            <li class="card">
+              <div class="card__head"><h3>Game Development</h3><span class="label">Gaming</span></div>
+              <a class="card__img" href="/gaming/#amfp-enhanced"><img src="/images/gaming/amfp-enhanced.jpg" alt="AMFP Enhanced banner" loading="lazy" /></a>
+              <p class="card__text">AMFP Enhanced: a modernised build of <em>Amnesia: A Machine for Pigs</em> from its GPL v3 source, with comfort options, a gamepad that works and proper CJK text, story left exactly as it was 🎮</p>
+              <p class="card__link"><a href="https://jackyko1991.github.io/amfp-enhanced/" target="_blank" rel="noopener">Guide</a> / <a href="https://github.com/jackyko1991/amfp-enhanced" target="_blank" rel="noopener"><svg class="gh-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>Code</a> / <a href="https://www.nexusmods.com/amnesiaamachineforpigs/mods/9" target="_blank" rel="noopener">Nexus Mods</a></p>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Tech stack -->
+        <section id="stack" aria-labelledby="stack-h">
+          <h2 class="section-h" id="stack-h">🛠️ Tech stack</h2>
+          <div class="box">
+            <div class="box__body">
+              <h3 class="stack__h">Languages</h3>
+              <ul class="badges">
+                <li class="badge" style="--c: #3572a5"><img class="badge__icon" src="/icons/python.svg" alt="" />Python</li>
+                <li class="badge" style="--c: #00599c"><img class="badge__icon" src="/icons/cplusplus.svg" alt="" />C++</li>
+                <li class="badge" style="--c: #3178c6"><img class="badge__icon" src="/icons/typescript.svg" alt="" />TypeScript</li>
+                <li class="badge" style="--c: #e16737">MATLAB</li>
+                <li class="badge" style="--c: #0175c2"><img class="badge__icon" src="/icons/dart.svg" alt="" />Dart</li>
+                <li class="badge" style="--c: #4b4b9a">Lean</li>
+              </ul>
+              <h3 class="stack__h">Imaging and simulation</h3>
+              <ul class="badges">
+                <li class="badge" style="--c: #1f6fb2">VTK</li>
+                <li class="badge" style="--c: #2d5f8b">ITK</li>
+                <li class="badge" style="--c: #b23a48">VMTK</li>
+                <li class="badge" style="--c: #3d6f9c">OpenFOAM</li>
+                <li class="badge" style="--c: #41cd52"><img class="badge__icon" src="/icons/qt.svg" alt="" />Qt</li>
+                <li class="badge" style="--c: #5c3ee8"><img class="badge__icon" src="/icons/opencv.svg" alt="" />OpenCV</li>
+                <li class="badge" style="--c: #4e9a8f">napari</li>
+                <li class="badge" style="--c: #6b7b8c"><img class="badge__icon" src="/icons/imagej.svg" alt="" />Fiji</li>
+                <li class="badge" style="--c: #2b7bb9">OME-Zarr</li>
+              </ul>
+              <h3 class="stack__h">Machine learning</h3>
+              <ul class="badges">
+                <li class="badge" style="--c: #ee4c2c"><img class="badge__icon" src="/icons/pytorch.svg" alt="" />PyTorch</li>
+                <li class="badge" style="--c: #ff6f00"><img class="badge__icon" src="/icons/tensorflow.svg" alt="" />TensorFlow</li>
+                <li class="badge" style="--c: #f7931e"><img class="badge__icon" src="/icons/scikitlearn.svg" alt="" />scikit-learn</li>
+                <li class="badge" style="--c: #7a4fd6">Cellpose</li>
+                <li class="badge" style="--c: #013243"><img class="badge__icon" src="/icons/numpy.svg" alt="" />NumPy</li>
+                <li class="badge" style="--c: #150458"><img class="badge__icon" src="/icons/pandas.svg" alt="" />Pandas</li>
+                <li class="badge" style="--c: #e5466b"><img class="badge__icon" src="/icons/dask.svg" alt="" />Dask</li>
+              </ul>
+              <h3 class="stack__h">Compute and tooling</h3>
+              <ul class="badges">
+                <li class="badge" style="--c: #2f6f4f">Slurm</li>
+                <li class="badge" style="--c: #2496ed"><img class="badge__icon" src="/icons/docker.svg" alt="" />Docker</li>
+                <li class="badge" style="--c: #3b5998">Apptainer</li>
+                <li class="badge" style="--c: #d6a100">Pixi</li>
+                <li class="badge" style="--c: #76b900"><img class="badge__icon" src="/icons/nvidia.svg" alt="" />CUDA</li>
+                <li class="badge" style="--c: #064f8c"><img class="badge__icon" src="/icons/cmake.svg" alt="" />CMake</li>
+                <li class="badge" style="--c: #646cff"><img class="badge__icon" src="/icons/vite.svg" alt="" />Vite</li>
+              </ul>
+              <div class="langbar" role="img" aria-label="Code by language: C++ 43%, Python 18%, Jupyter Notebook 18%, TypeScript 17%, MATLAB 1%, other 3%">
+                <span style="--w: 43.1%; --c: #f34b7d"></span>
+                <span style="--w: 18.2%; --c: #3572a5"></span>
+                <span style="--w: 17.6%; --c: #da5b0b"></span>
+                <span style="--w: 16.6%; --c: #3178c6"></span>
+                <span style="--w: 1.2%; --c: #e16737"></span>
+                <span style="--w: 3.3%; --c: #d1d9e0"></span>
+              </div>
+              <ul class="langs">
+                <li><span class="lang" style="background: #f34b7d"></span><strong>C++</strong> 43.1%</li>
+                <li><span class="lang" style="background: #3572a5"></span><strong>Python</strong> 18.2%</li>
+                <li><span class="lang" style="background: #da5b0b"></span><strong>Jupyter Notebook</strong> 17.6%</li>
+                <li><span class="lang" style="background: #3178c6"></span><strong>TypeScript</strong> 16.6%</li>
+                <li><span class="lang" style="background: #e16737"></span><strong>MATLAB</strong> 1.2%</li>
+                <li><span class="lang" style="background: #d1d9e0"></span><strong>Other</strong> 3.3%</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+<!--#include partials/footer.html -->
+  </body>
+</html>
