@@ -38,7 +38,7 @@ the profile shows a monogram.
 ## Reserved paths
 
 Other repositories publish project sites under this domain. Do not create top-level folders named
-`catalyzer`, `world-models`, `formalizer`, `tensorizer`, `clifford`, `kaizen-spec` or `polyphonizer`.
+`catalyzer`, `world-models`, `formalizer`, `tensorizer`, `clifford`, `kaizen-spec`, `polyphonizer` or `bia_benchmarking`.
 
 ## History
 
